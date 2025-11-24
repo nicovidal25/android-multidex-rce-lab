@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Archivos generados
+exploit_bundle.zip
+payload/bin/
+*.zip
+
+# Logs
+*.log
+/tmp/

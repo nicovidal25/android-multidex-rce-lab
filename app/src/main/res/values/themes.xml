@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme compatible with Support Library -->
+    <style name="Base.Theme.RCELabNowSecure" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorPrimaryDark">#1976D2</item>
+        <item name="colorAccent">#FF4081</item>
+    </style>
+
+    <style name="Theme.RCELabNowSecure" parent="Base.Theme.RCELabNowSecure" />
+</resources>

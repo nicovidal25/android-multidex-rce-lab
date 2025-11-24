@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Colores para el estado de seguridad (similar a Material3) -->
+    <color name="secure_color">#4CAF50</color> <!-- Verde Material Design -->
+    <color name="compromised_color">#F44336</color> <!-- Rojo Material Design -->
+</resources>
