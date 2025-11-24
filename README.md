@@ -114,5 +114,3 @@ Este escenario demuestra tres vulnerabilidades combinadas:
 ## Referencia Original
 
 [NowSecure Blog - A Pattern for Remote Code Execution using Arbitrary File Writes and MultiDex Applications](https://www.nowsecure.com/blog/2017/06/15/a-pattern-for-remote-code-execution-using-arbitrary-file-writes-and-multidex-applications/)
-
-**⚠️ Nota**: Este proyecto es solo para fines educativos y demostración de vulnerabilidades de seguridad. No usar para actividades maliciosas.
